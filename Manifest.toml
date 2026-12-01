@@ -2,7 +2,7 @@
 
 julia_version = "1.10.4"
 manifest_format = "2.0"
-project_hash = "d9ad1fa52dc8a8a415fe050e4fcf94ccb8acb79a"
+project_hash = "3e460e4bd55989a2148ded4c905db9dcf5354ae3"
 
 [[deps.Aqua]]
 deps = ["Compat", "Pkg", "Test"]
@@ -90,9 +90,9 @@ uuid = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 
 [[deps.LinearMaps]]
 deps = ["LinearAlgebra"]
-git-tree-sha1 = "ee79c3208e55786de58f8dcccca098ced79f743f"
+git-tree-sha1 = "68cc46ead8b16271078f190201a979c9bea00be0"
 uuid = "7a12625a-238d-50fd-b39a-03d52299707e"
-version = "3.11.3"
+version = "3.11.5"
 
     [deps.LinearMaps.extensions]
     LinearMapsChainRulesCoreExt = "ChainRulesCore"
@@ -119,6 +119,12 @@ version = "2.28.2+1"
 [[deps.MozillaCACerts_jll]]
 uuid = "14a3606d-f60d-562e-9121-12d972cd8159"
 version = "2023.1.10"
+
+[[deps.NFFT3]]
+deps = ["Aqua", "CpuId", "Libdl", "LinearAlgebra", "LinearMaps", "Test"]
+path = "."
+uuid = "53104703-03e8-40a5-ab01-812303a44cae"
+version = "1.2.2"
 
 [[deps.NetworkOptions]]
 uuid = "ca575930-c2e3-43a9-ace4-1e988b2c1908"
