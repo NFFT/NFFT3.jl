@@ -2,13 +2,13 @@
 
 julia_version = "1.10.4"
 manifest_format = "2.0"
-project_hash = "d9ad1fa52dc8a8a415fe050e4fcf94ccb8acb79a"
+project_hash = "3e460e4bd55989a2148ded4c905db9dcf5354ae3"
 
 [[deps.Aqua]]
 deps = ["Compat", "Pkg", "Test"]
-git-tree-sha1 = "12e575f31a6f233ba2485ed86b9325b85df37c61"
+git-tree-sha1 = "dcef9d014ddd0904947ccc0bec8f5c14f8b8add1"
 uuid = "4c88cf16-eb10-579e-8560-4a9242c79595"
-version = "0.8.7"
+version = "0.8.19"
 
 [[deps.ArgTools]]
 uuid = "0dad84c5-d112-42e6-8d28-ef12dabb789f"
@@ -119,6 +119,12 @@ version = "2.28.2+1"
 [[deps.MozillaCACerts_jll]]
 uuid = "14a3606d-f60d-562e-9121-12d972cd8159"
 version = "2023.1.10"
+
+[[deps.NFFT3]]
+deps = ["Aqua", "CpuId", "Libdl", "LinearAlgebra", "LinearMaps", "Test"]
+path = "."
+uuid = "53104703-03e8-40a5-ab01-812303a44cae"
+version = "1.2.2"
 
 [[deps.NetworkOptions]]
 uuid = "ca575930-c2e3-43a9-ace4-1e988b2c1908"
